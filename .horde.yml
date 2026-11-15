@@ -6,14 +6,13 @@ description: A Humane Web Text Generator.
 list: dev
 type: library
 authors:
-  -
-    name: Chuck Hagenbuch
+  - name: Chuck Hagenbuch
     user: chuck
     email: chuck@horde.org
     active: false
     role: lead
 version:
-  release: 3.0.0alpha3
+  release: 3.1.0-alpha
   api: 3.0.0alpha1
 state:
   release: alpha
@@ -27,3 +26,4 @@ dependencies:
   optional:
     composer:
       horde/test: ^3
+vendor: horde
